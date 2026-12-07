@@ -40,7 +40,7 @@ A lane-based action sequencer and scene automation plugin for **Honey Select 2 (
 
 ## Installation
 
-1. Download the latest `HS2_AutomaticStudio_vX.X.X.zip` from the [Releases](https://github.com/iamastarman60-creates/AutomaticStudio/releases) page.
+1. Download the latest `HS2_AutomaticStudio_vX.X.X.zip` from the [Releases](https://github.com/iamastarman60-creates/HS2-AutomaticStudio/releases) page.
 2. Extract the archive directly into your Honey Select 2 root directory (the folder containing `StudioNEOV2.exe` and `BepInEx\`).
 3. Confirm the file is placed at:
    `BepInEx\plugins\AutomaticStudio\AutomaticStudio.dll`
