@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+release_stage/
+*.zip
+*.dll
+*.pdb
+
+# Local machine paths & IDE files
+Directory.Build.props
+*.user
+.vs/
+.vscode/
+.idea/
+*.suo
+*.sln.docstates
+
+# OS clutter
+Thumbs.db
+Desktop.ini
