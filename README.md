@@ -1,5 +1,14 @@
 # Automatic Studio (HS2 StudioNEOV2)
 
+https://github.com/user-attachments/assets/e704eb44-892a-42d7-ac0a-3313e72ce6fc
+
+<img width="2552" height="1440" alt="Expressions" src="https://github.com/user-attachments/assets/783e0f7d-46d1-4806-9569-32d32757176a" />
+<img width="2552" height="1440" alt="Single Track Timeline Bake" src="https://github.com/user-attachments/assets/2fd1ae10-43da-4c21-a381-64de368bd4ef" />
+<img width="2552" height="1440" alt="Sequence Builder" src="https://github.com/user-attachments/assets/b79a0701-b4fa-4d1f-b14d-5c80718018cb" />
+<img width="2552" height="1440" alt="Amimations" src="https://github.com/user-attachments/assets/cec7731a-4423-4af6-9210-0ac6d5398005" />
+<img width="2552" height="1440" alt="Lighting" src="https://github.com/user-attachments/assets/b1fdc4e8-a6c5-4bb2-814c-ed09a05c9c7f" />
+
+
 A lane-based action sequencer and scene automation plugin for **Honey Select 2 (StudioNEOV2)**. Build multi-character animation, pose, expression, lighting, and fog sequences in plain "do this → then do this" order, chain reusable presets together, and bake everything into a single **Timeline** track for frame-accurate **VideoExport** rendering.
 
 ## Features
@@ -43,10 +52,3 @@ A lane-based action sequencer and scene automation plugin for **Honey Select 2 (
 3. Queue actions from **Tabs 1–4** (`+ Queue`), switch to **Tab 5 (Sequence)**, and press **▶ Play**.
 4. Click **Save .json** to store reusable blocks, and use **Presets → + Append** to chain multiple presets back-to-back.
 5. Click **Bake to Timeline 1.5.6**, optionally add camera keyframes in Timeline, and render via **VideoExport** (`Limit By: Timeline`).
-
-## Building from Source
-
-1. Install the [.NET SDK](https://dotnet.microsoft.com/download) (with .NET Framework 4.7.2 targeting support).
-2. Clone the repository and pass your HS2 installation directory:
-   ```powershell
-   dotnet build -c Release -p:HS2Dir="C:\Path\To\HoneySelect2"
